@@ -49,14 +49,6 @@ Citation Validation
     |
 Final Answer
 
-## Installation
-
-pip install -r requirements.txt
-
-## Generate Documents
-
-python generate_data.py
-
 ## Run Ingestion
 
 python ingest.py
