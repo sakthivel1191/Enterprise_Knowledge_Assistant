@@ -1,0 +1,418 @@
+[
+    {
+        "id": "5d9f1450208d924a2758f238a57ad0ee70fb3f6780f6084ab919873e454ed055",
+        "file": "document_1.docx",
+        "file_hash": "4c22fb95dfa660e2cb0c83bee78ec0fc7ce27bb98671cb3ed6df9f97d61d6379",
+        "page": null,
+        "chunk": 0,
+        "text": "Finance Company Document 1 Department: Finance Document Title: Finance Company Document 1 Department: Finance Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "574ecf1ef12d56a185c690dbdea2016a5727de223c74f8e411552271c947fa45",
+        "file": "document_10.docx",
+        "file_hash": "429893b1564fceb763a98f855f50ca418f12e58e1c1a6346d6ef2b96d5d92383",
+        "page": null,
+        "chunk": 0,
+        "text": "IT Company Document 10 Department: IT Document Title: IT Company Document 10 Department: IT Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "e7b5fe9044df7e0fa7346214544e718584a861f75757d74e83166f8c2efddc2e",
+        "file": "document_11.pdf",
+        "file_hash": "b4fbe5e2db9f6cad915e9708fa224066acbadbd451c6d24234a71ce9dd30ebb7",
+        "page": 1,
+        "chunk": 0,
+        "text": "Sales Company Document 11 Department: Sales Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "b2bd14f05a409a460a2984c767e225854d068eef737bdf9a707e5789713e5960",
+        "file": "document_12.csv",
+        "file_hash": "10ec9de0eca05e93372af3fc29d9a1e77f97c20aeb509d3bb4c8695a889bc699",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: Marketing Company Document 12 | department: Marketing | content: Document Title: Marketing Company Document 12 Department: Marketing Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "94ed77dec2dd3ee40166630abae54a68f6a57997d06407344335911c5f0bf483",
+        "file": "document_13.docx",
+        "file_hash": "ccc732d08ff729eec819856fd96e7deb21a71ad9b70b560d0b014d097f537db6",
+        "page": null,
+        "chunk": 0,
+        "text": "Operations Company Document 13 Department: Operations Document Title: Operations Company Document 13 Department: Operations Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "406488c78bb6f6c2a5b17362669a443562416aa7d542a677be38a237643093f5",
+        "file": "document_14.pdf",
+        "file_hash": "d8c27026c7c5df97ca5724e9ba0ab1c1ec734231185b8fa7295afa82a1c0ef70",
+        "page": 1,
+        "chunk": 0,
+        "text": "Legal Company Document 14 Department: Legal Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "6a3469eff7827350219d3acc0d91f6eb9e806a61ffd99fe86f6ec4cf53f8eca7",
+        "file": "document_15.csv",
+        "file_hash": "4fa030d29550ccddeadf697034088b6cd044ab9fc1ab6ef9408d4c0c509b5cca",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: Admin Company Document 15 | department: Admin | content: Document Title: Admin Company Document 15 Department: Admin Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "e05319e1ccdcceb87f69770a485f1833bf476686752a13d2cd1103b1c4dcf8a4",
+        "file": "document_16.docx",
+        "file_hash": "8e6f93d62ca7aa0a53b9db4c1aeb664e31acf006f8f31a3f23c1c50373706e8a",
+        "page": null,
+        "chunk": 0,
+        "text": "HR Company Document 16 Department: HR Document Title: HR Company Document 16 Department: HR Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "969e4860cf277358c4ad32e68db6e40df11223e6f073a097f7cdb78e38e39bb3",
+        "file": "document_17.pdf",
+        "file_hash": "3ba30bcb339daef78e84f426c2f45936f7a9673048ba0fa28142f740e04fadfb",
+        "page": 1,
+        "chunk": 0,
+        "text": "Finance Company Document 17 Department: Finance Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "71c54ee37f3732c90db2d342a4dc1f532a3c183572c9eb89245817b7b6f74850",
+        "file": "document_18.csv",
+        "file_hash": "1ad1a33e4fd9a29d5cae3b001c12364ffc3eed68d1471f6a9f0342933e156a1e",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: IT Company Document 18 | department: IT | content: Document Title: IT Company Document 18 Department: IT Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "f3ce707249f81b2a54c877e39dffb71a1f49a3ee6ed7f2bfb59c48695c612ce4",
+        "file": "document_19.docx",
+        "file_hash": "9f5d86543c7c2f1f761ac2755c9a31226001b2a3f43f989a3ca36073079dd614",
+        "page": null,
+        "chunk": 0,
+        "text": "Sales Company Document 19 Department: Sales Document Title: Sales Company Document 19 Department: Sales Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "263a1ba979706b88ad3f0ed346fe006a2971d3f4ad2eb1ce017ee4030e7fb2ff",
+        "file": "document_2.pdf",
+        "file_hash": "8eba64ff62df4addddbb1f28906ec0fe3678f497f39499bacd66516d2c1a79db",
+        "page": 1,
+        "chunk": 0,
+        "text": "IT Company Document 2 Department: IT Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "52220be6a72391a87ca82fb9f5b04a47f8649be976a8f41def3c05e55bf5a12a",
+        "file": "document_20.pdf",
+        "file_hash": "452c1e1d5ac4513d1e66204c1e30c2807631b6dc9feb15bf444396ca8848a6be",
+        "page": 1,
+        "chunk": 0,
+        "text": "Marketing Company Document 20 Department: Marketing Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "9892db42dfc6e123a7bb13021c94dde7a8629db0c9cf92d0ec6b63dd2d9c6c6c",
+        "file": "document_21.csv",
+        "file_hash": "9e84ab05ead670d29504dfe6f4574aacd13479709d1317aa42d7ff94dc0d6699",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: Operations Company Document 21 | department: Operations | content: Document Title: Operations Company Document 21 Department: Operations Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "afc7ea4d401c6db6c705573da1e220d7ee28bb43d741c5085ae2f8e2425174a6",
+        "file": "document_22.docx",
+        "file_hash": "0dbdce5fec4cd9fcd5f6c4fec407604ed964af9fb87f5cb5c2290a028714d60d",
+        "page": null,
+        "chunk": 0,
+        "text": "Legal Company Document 22 Department: Legal Document Title: Legal Company Document 22 Department: Legal Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "1b69a912dd779154341be8055486032165adba291fbd8ffa4650929f4fb1cd40",
+        "file": "document_23.pdf",
+        "file_hash": "21884298a003c280a45c1f606280e0a9983d9f64be90c2cd2cd109fa3abccbd9",
+        "page": 1,
+        "chunk": 0,
+        "text": "Admin Company Document 23 Department: Admin Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "2f886e23305e73e289138550d261ebf58a084ce60aaf1fe7e3518a38f3a5508f",
+        "file": "document_24.csv",
+        "file_hash": "0cb4d12feee65d866609c3d8ad4264f08a78799949249b3936f74c2808a270b8",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: HR Company Document 24 | department: HR | content: Document Title: HR Company Document 24 Department: HR Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "d5fca5926cadf2babce5bfbe319098c6aedaae6e6b1f506ea5b43f4279ad97ec",
+        "file": "document_25.docx",
+        "file_hash": "261250564dbd27f990bf0eb9d190cb8a1eb6026666d8b081ef17e71ec66c6799",
+        "page": null,
+        "chunk": 0,
+        "text": "Finance Company Document 25 Department: Finance Document Title: Finance Company Document 25 Department: Finance Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "abc6b1095e14f038acc859f280ce7da7715bc2df678ad4589077f21cec2d45e5",
+        "file": "document_26.pdf",
+        "file_hash": "f5e05ae579a56d6c5e844bc4154df996a944bc4fea833224323f92d0b353d47d",
+        "page": 1,
+        "chunk": 0,
+        "text": "IT Company Document 26 Department: IT Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "7c50ef4a14703c3a9f52ffe8a19e2acca3fb83464544498f7e30f91e7837162e",
+        "file": "document_27.csv",
+        "file_hash": "b4a7958aaccb00e75f2a8409396c2b657f15c3907ca5ffc69f215a6363629ab6",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: Sales Company Document 27 | department: Sales | content: Document Title: Sales Company Document 27 Department: Sales Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "3f341ec75927ddce47f10d91af58fdefa54f5585890a5bf3066cd75dd54a351a",
+        "file": "document_28.docx",
+        "file_hash": "819f50caa55a57a51110aa5614d3f54c7955617344d14a8a7e82eb51a7d504fb",
+        "page": null,
+        "chunk": 0,
+        "text": "Marketing Company Document 28 Department: Marketing Document Title: Marketing Company Document 28 Department: Marketing Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "6b6f2b47aa513ec19ca8fefe9169d9b09ee22004703b3b76bb3b4d56f0fa5ff7",
+        "file": "document_29.pdf",
+        "file_hash": "57be8d113c7e6d83dd08efdee7f42fb6968a5ca52b80cdc415a95667a5be7577",
+        "page": 1,
+        "chunk": 0,
+        "text": "Operations Company Document 29 Department: Operations Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "54dbed0b8b6451811dbc39dfabd6d9b16a4e6fbb42256c751a55b7288d643c6c",
+        "file": "document_3.csv",
+        "file_hash": "bcbdf35b2b29cc4f46dcffd90c2f8516d38d0d36d6f90b3accf65d57a569e165",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: Sales Company Document 3 | department: Sales | content: Document Title: Sales Company Document 3 Department: Sales Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "92886d00fe5ae18173ef6c5cc93f68381c38793afbe2f23cd9c414dea149c780",
+        "file": "document_30.csv",
+        "file_hash": "3363bec034e36fe42887237ffa5adc5b5be6d63796875baeceb67448d8d61c6f",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: Legal Company Document 30 | department: Legal | content: Document Title: Legal Company Document 30 Department: Legal Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "84d3b40111ffc3bc1f9c8bd40b347b4f67339872fa80976275632cff26e665da",
+        "file": "document_31.docx",
+        "file_hash": "e8f09707ed6287286db7fd46aa180e3d3be0d91c29043717da008144cdc5727d",
+        "page": null,
+        "chunk": 0,
+        "text": "Admin Company Document 31 Department: Admin Document Title: Admin Company Document 31 Department: Admin Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "c4fbca6b40f85355a9abd08532022a71ab3d297e36a4f3d2a3a380b3a9e73b7b",
+        "file": "document_32.pdf",
+        "file_hash": "02e2692c99994262646ee88eea349cdbf7387da3070dbfa1fcb73f358c23bd83",
+        "page": 1,
+        "chunk": 0,
+        "text": "HR Company Document 32 Department: HR Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "80cfd5c10c638ab2ba8f9db0798c3a4e3e8ca012e5d64ba146807f58f60069d1",
+        "file": "document_33.csv",
+        "file_hash": "e6164c3cd4986b6b12fea244b13496cabb75705efef742b7009c51f79893e593",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: Finance Company Document 33 | department: Finance | content: Document Title: Finance Company Document 33 Department: Finance Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "5e72ad81834e91c725fb17751d41808f8533987b0e815bb01b599949c1c4c09e",
+        "file": "document_34.docx",
+        "file_hash": "1d671412efe3697b06d7efb629d3cf6dbc24205c8a168e0ebcbc944656ca8c42",
+        "page": null,
+        "chunk": 0,
+        "text": "IT Company Document 34 Department: IT Document Title: IT Company Document 34 Department: IT Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "4f43d1b497b5ac636409f09b7141fbab58057b80223ed31fe54bc15ee89eb794",
+        "file": "document_35.pdf",
+        "file_hash": "0910b10f2505681c02a6536d64b14cccf66aae56e936cf3b5b2bf14f9e2abf39",
+        "page": 1,
+        "chunk": 0,
+        "text": "Sales Company Document 35 Department: Sales Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "14aa1c86132fe89ec1be98310aa06bff3a49eccc0cf52d9ca20d07f131712252",
+        "file": "document_36.csv",
+        "file_hash": "49d84ed8ec2fec35584108675a4c6118ad399699e8370adc6cdb8554cc0c9cb6",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: Marketing Company Document 36 | department: Marketing | content: Document Title: Marketing Company Document 36 Department: Marketing Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "a0c15d2984d604c84c72035c37364c7ed5e8463c4ee80e82e1bd1fd116e1260f",
+        "file": "document_37.docx",
+        "file_hash": "a8e4fc0ce8f91ea170772ccbc3b04983898b6fa020449caa0db0cdd096786d7d",
+        "page": null,
+        "chunk": 0,
+        "text": "Operations Company Document 37 Department: Operations Document Title: Operations Company Document 37 Department: Operations Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "a2bedbec5546243e393a34bdcc849523be392092b5f0e4b559d483b05a8a7476",
+        "file": "document_38.pdf",
+        "file_hash": "382e36c7ae64d2c2a2ac4dff20e7f4d0e10b82b34f59162313c54ea2ee3add41",
+        "page": 1,
+        "chunk": 0,
+        "text": "Legal Company Document 38 Department: Legal Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "afe8166d4260739086e8f33f6ff244bcee384d80c52d143a0f6dc8b443c0a61e",
+        "file": "document_39.csv",
+        "file_hash": "55907e2c3887e36edf34d6570a458f34fa56713f323a8d9bacd1aa07c1018219",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: Admin Company Document 39 | department: Admin | content: Document Title: Admin Company Document 39 Department: Admin Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "7fb51ff3c63441ff7eed62503bbb3cfc21f1043bc4520787d3490b9aff17831a",
+        "file": "document_4.docx",
+        "file_hash": "95662246d2d137ece8eda55b408acab940fb31bcfe80416f80b1ee46e91f4973",
+        "page": null,
+        "chunk": 0,
+        "text": "Marketing Company Document 4 Department: Marketing Document Title: Marketing Company Document 4 Department: Marketing Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "0c246480b9887b92156b87ce6b2350c80ea75edac0ee0b2fb00a85e35ef23997",
+        "file": "document_40.docx",
+        "file_hash": "f1db3b4217fcf0a12ccd26b1d35d5e2480aece695da10baca7394357af36b254",
+        "page": null,
+        "chunk": 0,
+        "text": "HR Company Document 40 Department: HR Document Title: HR Company Document 40 Department: HR Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "4599250be4433e690b89cf76c7e45d81bea206cced8f95200a4137d6588dc0e7",
+        "file": "document_41.pdf",
+        "file_hash": "4da008f9256855dd2d00c0ed159163798177b74b9a8150b391914439ffbc070b",
+        "page": 1,
+        "chunk": 0,
+        "text": "Finance Company Document 41 Department: Finance Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "33fdc576b813b21385a4a3a091b27070c277fa6c0db802b8fa3a539a6e603676",
+        "file": "document_42.csv",
+        "file_hash": "0d8db52f968ebf98f3c38f2d7f874d0bef9a925c79f498af04214b84095506cb",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: IT Company Document 42 | department: IT | content: Document Title: IT Company Document 42 Department: IT Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "811e2f93a593a7c7585569b97f529aae6ca4885150f0f9b9ee7142b4bd1fd161",
+        "file": "document_43.docx",
+        "file_hash": "aa1d50bb5f06ce34cb4d76f894743573fc55b059916d0e74c59d39b6a2d03af6",
+        "page": null,
+        "chunk": 0,
+        "text": "Sales Company Document 43 Department: Sales Document Title: Sales Company Document 43 Department: Sales Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "8ac4f40740ae91da23c9e55c4b3bbd706d65d2dc7a82e0a298b6689e1b444542",
+        "file": "document_44.pdf",
+        "file_hash": "8bd855d12117387d391e7d54744a2238e0b848d8dbc81afc8a29bad13978c0d9",
+        "page": 1,
+        "chunk": 0,
+        "text": "Marketing Company Document 44 Department: Marketing Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "0c978e30a0c7868b1433f17e86fc03116ac571cb579f95131e0521c2d043bee7",
+        "file": "document_45.csv",
+        "file_hash": "32d3ed2b21dd7560c36ad3dd4dc5d6bf1d186a1b2b3c527ff36a71100a12be26",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: Operations Company Document 45 | department: Operations | content: Document Title: Operations Company Document 45 Department: Operations Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "7d8950b07799d68e825987d42789996bbdc91fb737dc5ff6ea0c2221b2436e9c",
+        "file": "document_46.docx",
+        "file_hash": "0916b4e1ff31d25b77ee04f41379734077f535ee1c7bd674b727b90e9204171c",
+        "page": null,
+        "chunk": 0,
+        "text": "Legal Company Document 46 Department: Legal Document Title: Legal Company Document 46 Department: Legal Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "990487bffaa0cfaba4d264332c6db3786798cdf4be5cba292413d4085e205f56",
+        "file": "document_47.pdf",
+        "file_hash": "c4c638df7629c7cf5ce9f08aa078619191f119a89a3db8db4c71bf5b165256da",
+        "page": 1,
+        "chunk": 0,
+        "text": "Admin Company Document 47 Department: Admin Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "2dfcbd68ef55ca04f148d191c2e32cf98e6c3d0939dd4cea4f475825c9da399a",
+        "file": "document_48.csv",
+        "file_hash": "3ced57c5989a85b9ceebab6cc0ef3c9be5c0acdb549459bfff1ecf9720610bad",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: HR Company Document 48 | department: HR | content: Document Title: HR Company Document 48 Department: HR Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "57f76a49b9a5b79e0bc85882e29a89534d7a8537ac3d1be2ee4d1bba0477f3dd",
+        "file": "document_49.docx",
+        "file_hash": "a432356478e85958d43e16100ff7eb9b1b3ffc7c270e8e9d71868ce280c79c47",
+        "page": null,
+        "chunk": 0,
+        "text": "Finance Company Document 49 Department: Finance Document Title: Finance Company Document 49 Department: Finance Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "38df0e165339a1756d5da7b63032a63981c122df80038d5d6c3d0d9d56964d7e",
+        "file": "document_5.pdf",
+        "file_hash": "98abd023a87202313bad087a7af37101e8f0421e20d955a1b1bcebe0a886aa07",
+        "page": 1,
+        "chunk": 0,
+        "text": "Operations Company Document 5 Department: Operations Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "56ea4022e56b84d6db44ceb9d0a814c04ffb24b1bb8dfa0389dd0e6a2b644cfb",
+        "file": "document_50.pdf",
+        "file_hash": "cafed3d4d0e1c0b080ab5c8c95efc872c57a19177d0899ed60bdd718f43b6b9a",
+        "page": 1,
+        "chunk": 0,
+        "text": "IT Company Document 50 Department: IT Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "0d7b0ddb513fa15e7f65fda31de5928b9619154ef0472579f6ea867bbcdeb43c",
+        "file": "document_51.csv",
+        "file_hash": "30894019b1bc9fb65b4ce5daf1d56d5d6ef0a0e064da73a92185df0500a75813",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: Sales Company Document 51 | department: Sales | content: Document Title: Sales Company Document 51 Department: Sales Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "df6a1f4f93c5badad8732e2cb513a34c797ffec096eeb5328a0053ce2ee4aca1",
+        "file": "document_52.docx",
+        "file_hash": "ffe59f1212e051a606e7061b47834095aed285643bd331b7f067dd291f6695bb",
+        "page": null,
+        "chunk": 0,
+        "text": "Marketing Company Document 52 Department: Marketing Document Title: Marketing Company Document 52 Department: Marketing Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "e57aeabd14a087981d776ee216b10cbffc468598b2831837259c4a3379dd8b6c",
+        "file": "document_6.csv",
+        "file_hash": "d16be8411fc070e2b7e10d2a3c4599857956a4908cc14ad5de86089bfcb384f2",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: Legal Company Document 6 | department: Legal | content: Document Title: Legal Company Document 6 Department: Legal Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "1b473c97223569758cd636425921c20184e1d98c65077fe67c7db8a8d79ab01d",
+        "file": "document_7.docx",
+        "file_hash": "f708bfb200138f9ae346682aaa7581ab802ed52f624008bd592c5582ad5d023a",
+        "page": null,
+        "chunk": 0,
+        "text": "Admin Company Document 7 Department: Admin Document Title: Admin Company Document 7 Department: Admin Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    },
+    {
+        "id": "b8abe5658e33f2632466d073471f14289cfc454630b38831a59bc083695b060b",
+        "file": "document_8.pdf",
+        "file_hash": "9d0bacece0ad7e78e6c7fd806ed9cffe4870d3c8c9a331ab3334a57975d87516",
+        "page": 1,
+        "chunk": 0,
+        "text": "HR Company Document 8 Department: HR Company Policy Leave requests must be approved by managers. Employees must protect confidential information."
+    },
+    {
+        "id": "fdf443d44e2ee9ab02dbbf40b8395be7f7302d0093f721a6926b126efb629bcb",
+        "file": "document_9.csv",
+        "file_hash": "c42391dc68bd2abb69e23324e6df06ed39c572bb27e23d1f91a6d835522a9e82",
+        "page": 1,
+        "chunk": 0,
+        "text": "title: Finance Company Document 9 | department: Finance | content: Document Title: Finance Company Document 9 Department: Finance Company Policy: Employees must follow company rules and procedures. Leave requests must be approved by the manager. Employees must protect confidential company information. Working hours are from 9 AM to 6 PM. Company information must be handled securely."
+    }
+]

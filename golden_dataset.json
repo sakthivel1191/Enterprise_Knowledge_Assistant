@@ -1,0 +1,13 @@
+
+[
+    {
+        "question": "What is the company leave policy?",
+        "answer": "Employees must get manager approval.",
+        "ground_truth": "Leave requests must be approved by the manager."
+    },
+    {
+        "question": "What are company working hours?",
+        "answer": "Working hours are 9 AM to 6 PM.",
+        "ground_truth": "Company working hours are from 9 AM to 6 PM."
+    }
+]
